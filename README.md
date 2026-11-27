@@ -1,21 +1,18 @@
-# Addressbook Management System
+# AddressBook
 
-A console-based Address Book Management System developed in C. This application allows users to manage contacts
-efficiently using file handling and structures.
+A menu-driven Contact Management System developed using C. It enables users to create, search, edit, delete, and display contacts efficiently using structures and file handling for persistent data storage.
 
 ## Features
 
-- Add Contact
+- Create Contact
 - Search Contact
 - Edit Contact
 - Delete Contact
-- Display Contacts
-- Save Contacts to CSV File
-- Sort Contacts
+- List contacts
   - By Name
   - By Mobile Number
   - By Email
-- Loading Animation
+- Save Contacts
 - Input Validation
 
 ## Technologies Used
@@ -35,7 +32,7 @@ AddressBook/
 ├── main.c
 ├── contact.c
 ├── contact.h
-├── contacts.csv
+├── database.csv
 └── README.md
 ```
 
@@ -53,6 +50,6 @@ gcc main.c contact.c -o output
 
 ## Author
 
-**Ramesh Pandhare**
+**SARAYU YALAGANDULA**
 
-GitHub: https://github.com/ramesh330
+GitHub: [https://github.com/SarayuYalagandula]
