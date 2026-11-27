@@ -21,7 +21,6 @@ A menu-driven Contact Management System developed using C. It enables users to c
 - Structures
 - File Handling
 - String Handling
-- Git
 - GitHub
 
 ## Project Structure
