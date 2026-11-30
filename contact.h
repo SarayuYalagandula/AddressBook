@@ -32,12 +32,11 @@ void loadcontacts(AddressBook *addressBook);
 int search_name(AddressBook *addressBook);
 int search_number(AddressBook *addressBook);
 int search_mail(AddressBook *addressBook);
-void savecontacts(AddressBook *addressBook);
-void loadcontacts(AddressBook *addressBook);
 int validateN(char *str);
 int validateM(char *str);
 int validateE(char *str);
 int isDuplicatePhone(AddressBook *addressBook, char *phone);
+int isDuplicateEmail(AddressBook *addressBook, char *email);
 void swap(AddressBook *addressBook, int j);
 
 #endif
